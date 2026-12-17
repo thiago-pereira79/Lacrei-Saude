@@ -15,9 +15,9 @@
 
 > **Aviso:** este é um projeto independente, desenvolvido por Thiago Pereira para o Desafio Técnico Front-end da Lacrei Saúde. Tem finalidade demonstrativa e de portfólio; não é um produto oficial, não representa uma parceria institucional e não é uma plataforma de atendimento em saúde em produção. Os perfis são fictícios e os conteúdos institucionais são conceituais, sem representar políticas oficiais da Lacrei Saúde.
 
-[Aplicação em produção](https://lacrei-saude-beryl.vercel.app/)
+[**Acessar aplicação**](https://lacrei-saude-beryl.vercel.app/) · [**Repositório no GitHub**](https://github.com/thiago-pereira79/Lacrei-Saude)
 
-[Sobre o projeto](#sobre-o-projeto) · [Capturas da interface](#capturas-da-interface) · [Recursos principais](#recursos-principais) · [Tecnologias](#tecnologias) · [Execução local](#como-executar-localmente) · [Testes e validações](#testes-e-validações)
+---
 
 ## Navegação
 
@@ -27,6 +27,7 @@
 - [Recursos principais](#recursos-principais)
 - [Estrutura e funcionamento](#estrutura-e-funcionamento)
 - [Identidade visual e experiência](#identidade-visual-e-experiência)
+- [Decisões técnicas](#decisões-técnicas)
 - [Tecnologias](#tecnologias)
 - [Estrutura de diretórios](#estrutura-de-diretórios)
 - [Como executar localmente](#como-executar-localmente)
@@ -34,15 +35,19 @@
 - [Testes e validações](#testes-e-validações)
 - [Rollback](#rollback)
 - [Uso de IA e refatoração](#uso-de-ia-e-refatoração)
-- [Limitações do escopo demonstrativo](#limitações-do-escopo-demonstrativo)
+- [Escopo do projeto](#escopo-do-projeto)
 - [Licença](#licença)
 - [Autoria](#autoria)
 
 ## Sobre o projeto
 
-Desenvolvi esta aplicação como solução demonstrativa para o Desafio Técnico Front-end da Lacrei Saúde. A proposta é apresentar uma jornada simples entre conhecer a iniciativa, entender como a busca funciona e explorar perfis fictícios de profissionais.
+Desenvolvi esta aplicação como solução demonstrativa para o Desafio Técnico Front-end da Lacrei Saúde.
 
-A interface organiza a descoberta por pesquisa e filtros, mantendo as informações importantes visíveis e identificando os limites da demonstração. O conteúdo e os dados foram criados para o projeto; não representam profissionais cadastrados, serviços oferecidos ou políticas da Lacrei Saúde.
+A proposta é apresentar uma experiência digital que facilite a descoberta de profissionais, conectando uma navegação simples a uma interface acolhedora, acessível e responsiva.
+
+A jornada começa na página inicial, apresenta a proposta do projeto e conduz à busca de profissionais, onde é possível pesquisar, combinar filtros e explorar perfis demonstrativos.
+
+Mais do que apresentar informações, o projeto busca demonstrar como decisões de UX e UI podem contribuir para uma experiência mais clara, inclusiva e intuitiva.
 
 ## Acesso à aplicação
 
@@ -50,64 +55,106 @@ A interface organiza a descoberta por pesquisa e filtros, mantendo as informaç�
 
 [https://lacrei-saude-beryl.vercel.app/](https://lacrei-saude-beryl.vercel.app/)
 
-A aplicação está hospedada na Vercel. O código-fonte e o histórico de desenvolvimento estão disponíveis no [GitHub](https://github.com/thiago-pereira79/Lacrei-Saude).
+A aplicação está hospedada na Vercel e conectada ao repositório GitHub.
 
 ## Capturas da interface
 
-O diretório [`screenshots/`](screenshots/) reúne capturas PNG da aplicação em desktop e mobile, além de imagens preparadas para apresentação no LinkedIn.
+O diretório [`screenshots/`](screenshots/) reúne capturas da aplicação em desktop e mobile, além de imagens preparadas para apresentação do projeto.
 
-As capturas completas incluem a [Home desktop](screenshots/desktop/home-fullpage.png), a [busca desktop](screenshots/desktop/profissionais-fullpage.png), o [perfil de Gabriel Costa desktop](screenshots/desktop/perfil-gabriel-costa-fullpage.png) e versões mobile.
+Entre os principais registros estão:
 
-As páginas institucionais `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` ainda não existem no App Router. Os arquivos `*-indisponivel.png` registram a resposta 404 atual, não páginas institucionais implementadas.
+- [Home desktop](screenshots/desktop/home-fullpage.png)
+- [Busca de profissionais desktop](screenshots/desktop/profissionais-fullpage.png)
+- [Perfil de Gabriel Costa desktop](screenshots/desktop/perfil-gabriel-costa-fullpage.png)
+
+As demais capturas estão organizadas nas pastas `desktop/`, `mobile/` e `linkedin/`.
 
 ## Recursos principais
 
-- **Página inicial:** hero com chamada para a busca, seções conceituais de missão e funcionamento, conteúdo sobre acolhimento e FAQ com dez perguntas. A navegação usa âncoras para as seções da Home.
-- **Busca de profissionais:** pesquisa textual e filtros combináveis de especialidade, modalidade e localidade, com contagem atualizada dos resultados e ação para limpar os critérios.
-- **Estados de interface:** carregamento, resultados, lista vazia e erro demonstrativo. A opção de erro é apresentada como parte da demonstração.
-- **Perfis demonstrativos:** dezoito registros fictícios armazenados em JSON, com páginas estáticas de detalhes em `/profissionais/[id]`.
-- **Navegação responsiva:** header com menu móvel, links da Home e CTA para a busca; header e footer são reutilizados nas páginas.
-- **Acessibilidade implementada:** HTML semântico, link para pular ao conteúdo principal, controles nativos, labels, foco visível, nomes acessíveis no menu e respeito a `prefers-reduced-motion`.
+- **Página inicial:** apresentação do projeto, seções sobre acolhimento e funcionamento, chamadas para ação e FAQ com dez perguntas.
+- **Busca de profissionais:** pesquisa textual e filtros combináveis por especialidade, modalidade e localidade.
+- **Resultados dinâmicos:** contagem atualizada de resultados, possibilidade de limpar os filtros e apresentação de estados distintos da busca.
+- **Estados de interface:** carregamento, resultados, lista vazia e erro demonstrativo.
+- **Perfis demonstrativos:** dezoito registros fictícios armazenados em JSON, com páginas individuais de detalhes.
+- **Navegação responsiva:** cabeçalho com menu móvel, navegação entre páginas e rodapé compartilhado.
+- **Acessibilidade:** HTML semântico, link para pular ao conteúdo principal, labels, foco visível, nomes acessíveis nos controles e respeito à preferência `prefers-reduced-motion`.
 
-Os registros atuais não incluem imagens de retrato. O componente de retrato mostra as iniciais de cada nome; ele também aceita uma imagem local quando um campo `image` for adicionado aos dados.
+Os registros atuais não incluem imagens de retrato. Nesses casos, o componente apresenta as iniciais dos profissionais, mantendo a consistência visual dos cards e perfis.
 
 ## Estrutura e funcionamento
 
-As páginas e os dados estáticos permanecem em Server Components quando não precisam de interação no navegador. O menu móvel, o FAQ e a busca usam Client Components para estado e eventos. As páginas dos perfis são geradas a partir dos IDs dos registros durante o build.
+A aplicação utiliza o App Router do Next.js para organizar as rotas e os componentes.
 
-A busca lê [`src/data/professionals.json`](src/data/professionals.json) por meio de [`src/services/professionals.ts`](src/services/professionals.ts). O serviço aplica pesquisa e filtros em memória e retorna uma Promise com atraso artificial para demonstrar o estado de carregamento. Um parâmetro interno permite simular erro. Essa camada não faz requisições HTTP e não é uma API real.
+As páginas e os dados que não precisam de interação no navegador utilizam Server Components. Os componentes que dependem de estado e eventos, como menu móvel, FAQ e busca, utilizam Client Components.
 
-| Parte | Implementação |
-|---|---|
-| Rotas e metadados | App Router em `src/app/`; a Home está em `/`, a busca em `/profissionais` e os detalhes em `/profissionais/[id]`. |
-| Layout compartilhado | `Header`, `Footer`, marca, botões, ícones e títulos em `src/components/`. |
-| Funcionalidades | Home/FAQ em `src/features/home/`; busca, filtros, cards e retratos em `src/features/professionals/`. |
-| Dados e regras | JSON local, serviço assíncrono de demonstração e tipos compartilhados em `src/data/`, `src/services/` e `src/types/`. |
-| Estilos | Tokens em [`src/styles/theme.ts`](src/styles/theme.ts), estilos globais e registro de Styled-Components no App Router. |
-| Testes | Testes Vitest e React Testing Library ficam próximos aos componentes e às páginas cobertas. |
+Os perfis são gerados a partir dos identificadores dos registros durante o build, permitindo a criação de páginas estáticas individuais.
+
+### Mock de integração
+
+A busca utiliza dados locais armazenados em [`src/data/professionals.json`](src/data/professionals.json), processados por [`src/services/professionals.ts`](src/services/professionals.ts).
+
+O serviço aplica os critérios de pesquisa e filtros em memória e retorna uma Promise com atraso artificial para representar o comportamento assíncrono de uma consulta.
+
+Essa abordagem permite demonstrar:
+
+- Pesquisa por texto.
+- Combinação de filtros.
+- Atualização dos resultados.
+- Estado de carregamento.
+- Estado sem resultados.
+- Simulação de falhas na consulta.
+
+A implementação funciona como um mock de integração, sem depender de uma API externa, backend ou banco de dados.
 
 ## Identidade visual e experiência
 
-O layout usa fundos claros, verde como cor de destaque, contraste escuro para o texto e espaços generosos entre grupos de conteúdo. A Home apresenta a proposta antes dos detalhes; na busca, a pesquisa aparece antes dos filtros e resultados. Os cards e as páginas de perfil mantêm uma hierarquia semelhante para facilitar a leitura e a comparação.
+A identidade visual foi construída para transmitir acolhimento, clareza e confiança, sem abrir mão de uma interface contemporânea.
 
-Os valores de cor, tipografia, espaçamento, borda, sombra, transição e breakpoint ficam centralizados em [`src/styles/theme.ts`](src/styles/theme.ts). São decisões visuais desta demonstração e aproximações feitas a partir das referências disponíveis; não devem ser tratadas como tokens oficiais do Marsha Design System.
+As principais decisões de UX e UI incluem:
 
-O projeto implementa recursos de acessibilidade, mas não declara conformidade WCAG nem uma nota Lighthouse. A seção [Testes e validações](#testes-e-validações) distingue verificações automatizadas de auditorias que não foram executadas nesta revisão.
+- **Paleta de cores:** fundos claros e tons de verde para criar uma experiência visual leve, com contraste escuro para facilitar a leitura.
+- **Hierarquia visual:** organização das informações por importância, conduzindo o usuário entre apresentação, busca e exploração dos perfis.
+- **Tipografia:** escolhas voltadas à legibilidade e à consistência entre títulos, textos, informações e elementos interativos.
+- **Espaçamento:** utilização de áreas de respiro para evitar sobrecarga visual e facilitar a leitura.
+- **Responsividade:** adaptação dos componentes e da navegação para diferentes tamanhos de tela.
+- **Acessibilidade:** atenção ao foco visível, à semântica dos elementos e à identificação dos controles.
+
+Os tokens de cores, tipografia, espaçamento, bordas, sombras, transições e breakpoints estão centralizados em [`src/styles/theme.ts`](src/styles/theme.ts).
+
+As decisões visuais são próprias desta implementação, desenvolvidas a partir das referências disponíveis para o desafio, sem representar os tokens oficiais do Marsha Design System.
+
+## Decisões técnicas
+
+A escolha das tecnologias considerou a organização do código, a reutilização de componentes, a manutenção e a experiência de desenvolvimento.
+
+| Decisão | Justificativa |
+|---|---|
+| Next.js com App Router | Organização das rotas, metadados e geração de páginas estáticas. |
+| React | Construção de componentes reutilizáveis e gerenciamento das interações da interface. |
+| TypeScript | Tipagem dos dados, componentes e serviços, reduzindo inconsistências durante o desenvolvimento. |
+| Styled-Components | Estilização por componente e centralização dos padrões visuais em um tema compartilhado. |
+| JSON local | Simulação de uma fonte de dados para demonstrar a busca sem depender de serviços externos. |
+| Server e Client Components | Separação entre conteúdo estático e funcionalidades que precisam de interação no navegador. |
+| Vitest e React Testing Library | Validação de serviços, componentes e comportamentos da aplicação. |
+| Vercel | Hospedagem da aplicação e integração com o repositório GitHub para publicação contínua. |
 
 ## Tecnologias
 
-| Tecnologia | Finalidade no projeto |
+| Tecnologia | Finalidade |
 |---|---|
-| Next.js 16 | App Router, páginas, metadados, geração estática dos perfis e build de produção. |
-| React 19 | Componentes e interações de menu, FAQ, busca e filtros. |
-| TypeScript | Tipagem para componentes, serviços e dados. |
-| Styled-Components | Estilos dos componentes e centralização dos tokens visuais. |
-| Vitest | Execução dos testes automatizados. |
-| React Testing Library | Testes de componentes pela perspectiva de interação e semântica. |
-| jsdom | Ambiente DOM usado pelos testes. |
-| `next/image` | Componente de imagem opcional para retratos; os dados atuais usam iniciais, pois não têm imagens cadastradas. |
+| Next.js 16 | Framework e gerenciamento de rotas. |
+| React 19 | Componentes e interações. |
+| TypeScript | Tipagem estática. |
+| Styled-Components | Estilização e organização visual. |
+| Vitest | Testes automatizados. |
+| React Testing Library | Testes de componentes e interações. |
+| jsdom | Ambiente DOM para execução dos testes. |
+| Vercel | Hospedagem e deploy. |
+| Git e GitHub | Versionamento e gerenciamento do código-fonte. |
 
-As versões exatas estão definidas em [`package.json`](package.json) e travadas em `package-lock.json`. O Next.js instalado requer Node.js `>=20.9.0`. O projeto não declara variáveis de ambiente necessárias.
+As versões estão definidas em [`package.json`](package.json) e `package-lock.json`.
+
+O projeto requer Node.js `>=20.9.0` e npm.
 
 ## Estrutura de diretórios
 
@@ -116,10 +163,12 @@ public/
 └── images/
     ├── diverse-community.png
     └── progress-pride-flag.webp
+
 screenshots/
-├── desktop/          # páginas completas em desktop e capturas 404
-├── mobile/           # páginas completas em mobile
-└── linkedin/         # telas individuais e composição de portfólio
+├── desktop/
+├── mobile/
+└── linkedin/
+
 src/
 ├── app/
 │   ├── error.tsx
@@ -127,129 +176,212 @@ src/
 │   ├── page.tsx
 │   └── profissionais/
 │       ├── page.tsx
-│       └── [id]/page.tsx
+│       └── [id]/
+│           └── page.tsx
 ├── components/
-│   ├── layout/       # Brand, Header e Footer
-│   └── ui/           # Button, Container, Icon e SectionHeading
+│   ├── layout/
+│   └── ui/
 ├── data/
 │   └── professionals.json
 ├── features/
-│   ├── home/         # HomePage e FAQ
-│   └── professionals/ # busca, filtros, cards, formulário e retratos
+│   ├── home/
+│   └── professionals/
 ├── services/
 │   └── professionals.ts
-├── styles/           # tema, estilos globais e StyledComponentsRegistry
+├── styles/
 ├── test/
 │   └── setup.ts
 └── types/
     └── professional.ts
+
 next.config.ts
 vitest.config.mts
 tsconfig.json
+package.json
+package-lock.json
 ```
 
-Os testes (`*.test.tsx`) estão junto aos componentes e páginas que cobrem. As referências principais são [`src/app/`](src/app/), [`src/features/`](src/features/), [`src/components/`](src/components/) e [`src/styles/`](src/styles/).
+Os testes estão organizados próximos aos componentes e às páginas que cobrem.
 
 ## Como executar localmente
 
-Requisitos: Node.js 20.9 ou superior e npm.
+### Requisitos
 
-Clone o repositório e entre na pasta do projeto:
+- Node.js 20.9 ou superior.
+- npm.
+- Git.
+
+### 1. Clonar o repositório
 
 ```bash
 git clone https://github.com/thiago-pereira79/Lacrei-Saude.git
+
 cd Lacrei-Saude
+```
+
+### 2. Instalar as dependências
+
+```bash
 npm ci
+```
+
+### 3. Iniciar o ambiente de desenvolvimento
+
+```bash
 npm run dev
 ```
 
-Abra `http://localhost:3000`.
+A aplicação estará disponível em:
 
-Não é necessário criar arquivo `.env` para executar a versão atual.
+[http://localhost:3000](http://localhost:3000)
 
-Para executar os testes durante o desenvolvimento, use:
+Não é necessário configurar variáveis de ambiente para executar a versão atual.
+
+## Build e deploy
+
+### Build de produção
+
+Para gerar a versão otimizada da aplicação:
+
+```bash
+npm run build
+```
+
+Após a conclusão, inicie o servidor de produção:
+
+```bash
+npm start
+```
+
+O servidor utiliza o build gerado anteriormente pelo comando `npm run build`.
+
+### Publicação na Vercel
+
+A aplicação está hospedada na Vercel:
+
+[https://lacrei-saude-beryl.vercel.app/](https://lacrei-saude-beryl.vercel.app/)
+
+O projeto está conectado ao repositório GitHub, com a branch `main` configurada para publicação.
+
+O fluxo de publicação é:
+
+1. Realizar as alterações no ambiente local.
+2. Executar os testes e validar o build.
+3. Registrar as alterações em um commit.
+4. Enviar as alterações para a branch `main`.
+5. A integração com a Vercel inicia uma nova implantação.
+
+A Vercel também disponibiliza ambientes de Preview Deploy para verificar alterações antes de disponibilizá-las na versão de produção.
+
+## Testes e validações
+
+Os testes automatizados utilizam Vitest, React Testing Library e jsdom.
+
+Na validação registrada para esta versão do projeto, foram obtidos os seguintes resultados:
+
+| Verificação | Resultado |
+|---|---|
+| `npm test` | 6 arquivos de teste e 26 testes aprovados. |
+| `npx tsc --noEmit` | Verificação de TypeScript aprovada, sem erros. |
+| `npm run build` | Build de produção concluído com sucesso. |
+| Geração estática | 23 páginas geradas, incluindo os 18 perfis demonstrativos. |
+
+### Executar os testes
+
+Para executar os testes uma vez:
+
+```bash
+npm test
+```
+
+Para acompanhar os testes durante o desenvolvimento:
 
 ```bash
 npm run test:watch
 ```
 
-## Build e deploy
+Para verificar a tipagem:
 
-Gere o build e inicie localmente o servidor de produção:
+```bash
+npx tsc --noEmit
+```
+
+Para validar o build:
 
 ```bash
 npm run build
-npm start
 ```
-
-O script `start` serve o build já gerado; ele não substitui o comando `build`.
-
-### Publicação na Vercel
-
-A aplicação está publicada na Vercel:
-
-[https://lacrei-saude-beryl.vercel.app/](https://lacrei-saude-beryl.vercel.app/)
-
-O projeto está conectado ao repositório GitHub. Novas alterações enviadas à branch `main` podem iniciar uma nova implantação automática pela integração entre GitHub e Vercel.
-
-A publicação pode ser acompanhada pelo painel do projeto na Vercel. O build de produção deve ser validado após cada atualização.
-
-## Testes e validações
-
-Os testes existentes usam Vitest, React Testing Library e jsdom. Na revisão desta documentação, em 17/12/2026, foram registrados os seguintes resultados:
-
-| Comando | Resultado observado |
-|---|---|
-| `npm test` | Aprovado: 6 arquivos de teste e 26 testes passaram. |
-| `npx tsc --noEmit` | Aprovado: sem erros de TypeScript. |
-| `npm run build` | Aprovado: build de produção concluído; o Next.js gerou 23 páginas estáticas, incluindo os 18 perfis demonstrativos. |
-
-Não existe script de lint no `package.json`. Não há testes end-to-end, auditoria automatizada com axe ou verificação responsiva automatizada configurados. O Lighthouse não foi executado nesta revisão; por isso não há pontuação atual de acessibilidade ou performance declarada aqui.
-
-As verificações acima não substituem testes manuais com tecnologias assistivas nem validação em produção.
 
 ## Rollback
 
-A publicação é gerenciada pela integração entre GitHub e Vercel.
+Caso uma atualização apresente algum comportamento inesperado em produção, existem duas alternativas para recuperar uma versão estável.
 
-Para desfazer uma alteração já registrada no Git sem reescrever o histórico, crie um commit de reversão e valide a versão resultante:
+### 1. Rollback pela Vercel
+
+A Vercel mantém o histórico de implantações do projeto.
+
+Pelo painel da plataforma, é possível consultar deployments anteriores e utilizar a opção de rollback quando disponível, restaurando uma versão previamente publicada sem precisar reconstruir manualmente a aplicação.
+
+Essa alternativa é útil para recuperar rapidamente uma versão estável enquanto a alteração é investigada.
+
+### 2. Reversão pelo Git
+
+Quando a alteração problemática já foi registrada em um commit, é possível utilizar `git revert` para criar um novo commit que desfaz as mudanças anteriores, preservando o histórico do repositório.
+
+Consulte os commits:
 
 ```bash
 git log --oneline
+```
+
+Identifique o commit que deseja reverter e execute:
+
+```bash
 git revert <hash-do-commit>
+```
+
+Depois, valide a aplicação:
+
+```bash
 npm ci
 npm test
 npm run build
 ```
 
-Depois da validação, envie a reversão à branch `main` para iniciar uma nova implantação.
+Se estiver tudo certo, envie a reversão para o GitHub:
 
-Também é possível consultar as implantações anteriores no painel da Vercel e utilizar os recursos de gerenciamento de deployments da plataforma.
+```bash
+git push origin main
+```
+
+A integração com a Vercel iniciará uma nova implantação a partir da versão revertida.
 
 ## Uso de IA e refatoração
 
-O assistente de IA Codex foi usado como apoio durante a implementação e as revisões deste projeto: análise de componentes, propostas de interface e textos, ajustes de código, testes e documentação.
+Ferramentas de inteligência artificial, especialmente Codex, foram utilizadas como apoio durante o desenvolvimento, principalmente na análise de componentes, exploração de soluções para interface, revisão de código, testes e documentação.
 
-As sugestões foram comparadas com a estrutura e os comportamentos presentes no código. Nesta revisão documental, também foram conferidos os scripts, rotas, dados e resultados de testes e build.
+As sugestões iniciais foram tratadas como propostas, não como implementações definitivas. Durante o processo, foram revisadas e adaptadas para atender à estrutura do projeto, à tipagem dos dados, à organização dos componentes e à consistência dos estilos.
 
-O README anterior registrava métricas de Lighthouse e uma contagem de testes que não correspondem às verificações executadas naquela revisão. Atualizei esses dados e removi pontuações que não foram revalidadas. Não foram gerados retratos para os perfis: os registros atuais não têm imagens e a interface usa iniciais como alternativa.
+Também foram avaliados os comportamentos da interface e os testes automatizados, com ajustes nas implementações sempre que necessário.
 
-## Limitações do escopo demonstrativo
+A utilização de IA funcionou como apoio ao desenvolvimento, mantendo a revisão técnica e as decisões finais sob responsabilidade do desenvolvedor.
 
-- Os dezoito profissionais e as informações dos perfis são fictícios e ilustrativos; não indicam credenciamento, disponibilidade ou vínculo real.
-- A busca usa JSON local e simula estados assíncronos. Não há backend, banco de dados ou integração com API real.
-- Não é possível agendar consultas, confirmar horários ou contatar profissionais por esta aplicação.
+## Escopo do projeto
+
+A aplicação foi construída com finalidade demonstrativa e possui algumas limitações de escopo:
+
+- Os dezoito profissionais e suas informações são fictícios e ilustrativos.
+- A busca utiliza dados locais em JSON, sem integração com uma API externa.
+- Não há backend ou banco de dados conectado.
+- Não é possível realizar agendamentos, confirmar horários ou entrar em contato com profissionais pela aplicação.
 - Os conteúdos institucionais são conceituais e não representam políticas oficiais da Lacrei Saúde.
-- Os tokens visuais são aproximações próprias do projeto, não tokens oficiais do Marsha Design System.
-- As rotas `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` não estão implementadas e retornam 404.
-- As capturas em `screenshots/` refletem o estado visual registrado; três capturas institucionais mostram a resposta 404 atual.
-- Não foi realizada nesta revisão uma auditoria WCAG completa, uma medição Lighthouse ou uma validação com leitor de tela.
+- Os recursos de acessibilidade foram considerados durante a implementação, sem declaração de conformidade WCAG certificada.
 
 ## Licença
 
-Este projeto está licenciado sob a licença MIT. Consulte o texto integral em [`LICENSE`](LICENSE).
+Este projeto está licenciado sob a licença MIT.
 
-Os direitos autorais são de Thiago Pereira, 2026.
+Consulte o arquivo [`LICENSE`](LICENSE) para conhecer os termos de utilização.
 
 ## Autoria
 
