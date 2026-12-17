@@ -1,10 +1,23 @@
+
 # Lacrei Saúde — cuidado que acolhe
 
-Desenvolvimento Front-end independente para o Desafio Técnico Front-end da Lacrei Saúde: uma demonstração de portfólio para explorar profissionais fictícios com clareza, autonomia e respeito à diversidade.
+**Uma experiência digital que coloca o acolhimento, a diversidade e o acesso ao cuidado em primeiro plano.**
 
-[<kbd>MIT · 2026</kbd>](LICENSE) <kbd>Status · demonstração</kbd> <kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>TypeScript</kbd> <kbd>Styled-Components</kbd> <kbd>Interface responsiva</kbd> <kbd>Recursos de acessibilidade</kbd> <kbd>Desafio Técnico Front-end · Lacrei Saúde</kbd>
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-FFD65A?labelColor=50372E)](LICENSE)
+![Publicado](https://img.shields.io/badge/Status-Publicado-A6CE72?labelColor=50372E)
+![Next.js](https://img.shields.io/badge/Next.js-16-FF7657?logo=next.js&logoColor=50372E&labelColor=FFF9ED)
+![React](https://img.shields.io/badge/React-19-A6CE72?logo=react&logoColor=50372E&labelColor=FFF9ED)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFD65A?logo=typescript&logoColor=50372E&labelColor=FFF9ED)
+![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?logo=styledcomponents&logoColor=FFF9ED&labelColor=50372E)
+![Interface responsiva](https://img.shields.io/badge/Interface-Responsiva-FF7657?labelColor=50372E)
+![Acessibilidade](https://img.shields.io/badge/Recursos-Acessibilidade-A6CE72?labelColor=50372E)
+![Vercel](https://img.shields.io/badge/Publicado_na-Vercel-FFD65A?logo=vercel&logoColor=50372E&labelColor=FFF9ED)
 
 > **Aviso:** este é um projeto independente, desenvolvido por Thiago Pereira para o Desafio Técnico Front-end da Lacrei Saúde. Tem finalidade demonstrativa e de portfólio; não é um produto oficial, não representa uma parceria institucional e não é uma plataforma de atendimento em saúde em produção. Os perfis são fictícios e os conteúdos institucionais são conceituais, sem representar políticas oficiais da Lacrei Saúde.
+
+[Aplicação em produção](https://lacrei-saude-beryl.vercel.app/)
+
+[Sobre o projeto](#sobre-o-projeto) · [Capturas da interface](#capturas-da-interface) · [Recursos principais](#recursos-principais) · [Tecnologias](#tecnologias) · [Execução local](#como-executar-localmente) · [Testes e validações](#testes-e-validações)
 
 ## Navegação
 
@@ -33,13 +46,19 @@ A interface organiza a descoberta por pesquisa e filtros, mantendo as informaç�
 
 ## Acesso à aplicação
 
-**Demonstração pública:** _URL do deploy pendente de publicação e confirmação._
+**Demonstração em produção:**
 
-Não há uma URL pública identificada neste repositório. Quando o deploy estiver disponível, insira aqui o endereço confirmado. Enquanto isso, execute a aplicação localmente seguindo [Como executar localmente](#como-executar-localmente).
+[https://lacrei-saude-beryl.vercel.app/](https://lacrei-saude-beryl.vercel.app/)
+
+A aplicação está hospedada na Vercel. O código-fonte e o histórico de desenvolvimento estão disponíveis no [GitHub](https://github.com/thiago-pereira79/Lacrei-Saude).
 
 ## Capturas da interface
 
-O diretório [`screenshots/`](screenshots/) reúne capturas PNG reais da aplicação em desktop e mobile, além de imagens preparadas para apresentação no LinkedIn. As capturas completas incluem a [Home desktop](screenshots/desktop/home-fullpage.png), a [busca desktop](screenshots/desktop/profissionais-fullpage.png), o [perfil de Gabriel Costa desktop](screenshots/desktop/perfil-gabriel-costa-fullpage.png) e versões mobile. As páginas institucionais `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` ainda não existem no App Router; os arquivos `*-indisponivel.png` registram a resposta 404 atual, não páginas institucionais implementadas.
+O diretório [`screenshots/`](screenshots/) reúne capturas PNG da aplicação em desktop e mobile, além de imagens preparadas para apresentação no LinkedIn.
+
+As capturas completas incluem a [Home desktop](screenshots/desktop/home-fullpage.png), a [busca desktop](screenshots/desktop/profissionais-fullpage.png), o [perfil de Gabriel Costa desktop](screenshots/desktop/perfil-gabriel-costa-fullpage.png) e versões mobile.
+
+As páginas institucionais `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` ainda não existem no App Router. Os arquivos `*-indisponivel.png` registram a resposta 404 atual, não páginas institucionais implementadas.
 
 ## Recursos principais
 
@@ -79,16 +98,16 @@ O projeto implementa recursos de acessibilidade, mas não declara conformidade W
 
 | Tecnologia | Finalidade no projeto |
 |---|---|
-| Next.js 16.5 | App Router, páginas, metadados, geração estática dos perfis e build de produção. |
-| React 19.3 | Componentes e interações de menu, FAQ, busca e filtros. |
-| TypeScript 5.9 | Tipagem estrita para componentes, serviços e dados. |
-| Styled-Components 6.7 | Estilos dos componentes e centralização dos tokens visuais. |
-| Vitest 5.1 | Execução dos testes automatizados. |
-| React Testing Library 16 | Testes de componentes pela perspectiva de interação e semântica. |
-| jsdom 27 | Ambiente DOM usado pelos testes. |
+| Next.js 16 | App Router, páginas, metadados, geração estática dos perfis e build de produção. |
+| React 19 | Componentes e interações de menu, FAQ, busca e filtros. |
+| TypeScript | Tipagem para componentes, serviços e dados. |
+| Styled-Components | Estilos dos componentes e centralização dos tokens visuais. |
+| Vitest | Execução dos testes automatizados. |
+| React Testing Library | Testes de componentes pela perspectiva de interação e semântica. |
+| jsdom | Ambiente DOM usado pelos testes. |
 | `next/image` | Componente de imagem opcional para retratos; os dados atuais usam iniciais, pois não têm imagens cadastradas. |
 
-As versões principais estão definidas em [`package.json`](package.json) e travadas em `package-lock.json`. O Next.js instalado requer Node.js `>=20.9.0`. O projeto não declara variáveis de ambiente necessárias.
+As versões exatas estão definidas em [`package.json`](package.json) e travadas em `package-lock.json`. O Next.js instalado requer Node.js `>=20.9.0`. O projeto não declara variáveis de ambiente necessárias.
 
 ## Estrutura de diretórios
 
@@ -116,7 +135,7 @@ src/
 │   └── professionals.json
 ├── features/
 │   ├── home/         # HomePage e FAQ
-│   └── professionals/# busca, filtros, cards, formulário e retratos
+│   └── professionals/ # busca, filtros, cards, formulário e retratos
 ├── services/
 │   └── professionals.ts
 ├── styles/           # tema, estilos globais e StyledComponentsRegistry
@@ -135,19 +154,24 @@ Os testes (`*.test.tsx`) estão junto aos componentes e páginas que cobrem. As 
 
 Requisitos: Node.js 20.9 ou superior e npm.
 
-Não há um endereço de repositório remoto configurado neste checkout. Depois de obter o endereço onde o repositório está hospedado, clone-o e entre na pasta criada:
+Clone o repositório e entre na pasta do projeto:
 
 ```bash
-# Substitua pelos valores fornecidos junto ao endereço do repositório.
-git clone URL_DO_REPOSITORIO
-cd PASTA_CRIADA_PELO_CLONE
+git clone https://github.com/thiago-pereira79/Lacrei-Saude.git
+cd Lacrei-Saude
 npm ci
 npm run dev
 ```
 
-Abra `http://localhost:3000`. Não é necessário criar arquivo `.env` para executar a versão atual.
+Abra `http://localhost:3000`.
 
-Para executar os testes durante o desenvolvimento, use `npm run test:watch`.
+Não é necessário criar arquivo `.env` para executar a versão atual.
+
+Para executar os testes durante o desenvolvimento, use:
+
+```bash
+npm run test:watch
+```
 
 ## Build e deploy
 
@@ -160,11 +184,19 @@ npm start
 
 O script `start` serve o build já gerado; ele não substitui o comando `build`.
 
-Não há deploy público, integração de deploy ou remoto Git configurado neste checkout. O briefing do desafio indicava preparação para Vercel, mas não foi possível confirmar uma implantação; portanto, este README não apresenta URL nem descreve um deploy como concluído. A aplicação não exige variáveis de ambiente. Antes de publicar, configure o repositório e o projeto na plataforma escolhida e valide o build nesse ambiente.
+### Publicação na Vercel
+
+A aplicação está publicada na Vercel:
+
+[https://lacrei-saude-beryl.vercel.app/](https://lacrei-saude-beryl.vercel.app/)
+
+O projeto está conectado ao repositório GitHub. Novas alterações enviadas à branch `main` podem iniciar uma nova implantação automática pela integração entre GitHub e Vercel.
+
+A publicação pode ser acompanhada pelo painel do projeto na Vercel. O build de produção deve ser validado após cada atualização.
 
 ## Testes e validações
 
-Os testes existentes usam Vitest, React Testing Library e jsdom. Na revisão desta documentação, em 17/12/2026, foram executados:
+Os testes existentes usam Vitest, React Testing Library e jsdom. Na revisão desta documentação, em 17/12/2026, foram registrados os seguintes resultados:
 
 | Comando | Resultado observado |
 |---|---|
@@ -172,11 +204,15 @@ Os testes existentes usam Vitest, React Testing Library e jsdom. Na revisão des
 | `npx tsc --noEmit` | Aprovado: sem erros de TypeScript. |
 | `npm run build` | Aprovado: build de produção concluído; o Next.js gerou 23 páginas estáticas, incluindo os 18 perfis demonstrativos. |
 
-Não existe script de lint no `package.json`. Não há testes end-to-end, auditoria automatizada com axe ou verificação responsiva automatizada configurados. O Lighthouse não foi executado nesta revisão; por isso não há pontuação atual de acessibilidade ou performance declarada aqui. As verificações acima não substituem testes manuais com tecnologias assistivas nem validação em produção.
+Não existe script de lint no `package.json`. Não há testes end-to-end, auditoria automatizada com axe ou verificação responsiva automatizada configurados. O Lighthouse não foi executado nesta revisão; por isso não há pontuação atual de acessibilidade ou performance declarada aqui.
+
+As verificações acima não substituem testes manuais com tecnologias assistivas nem validação em produção.
 
 ## Rollback
 
-Não há implantação publicada neste checkout para reverter. Para desfazer uma alteração já registrada no Git sem reescrever o histórico, crie um commit de reversão e valide a versão resultante:
+A publicação é gerenciada pela integração entre GitHub e Vercel.
+
+Para desfazer uma alteração já registrada no Git sem reescrever o histórico, crie um commit de reversão e valide a versão resultante:
 
 ```bash
 git log --oneline
@@ -186,28 +222,34 @@ npm test
 npm run build
 ```
 
-Depois da validação, publique a reversão pelo fluxo do repositório e da plataforma que vier a ser configurada. Não há remoto Git nem procedimento de rollback de deploy confirmado neste projeto.
+Depois da validação, envie a reversão à branch `main` para iniciar uma nova implantação.
+
+Também é possível consultar as implantações anteriores no painel da Vercel e utilizar os recursos de gerenciamento de deployments da plataforma.
 
 ## Uso de IA e refatoração
 
-O assistente de IA Codex foi usado como apoio durante a implementação e as revisões deste projeto: análise de componentes, propostas de interface e textos, ajustes de código, testes e documentação. As sugestões foram comparadas com a estrutura e os comportamentos presentes no código; nesta revisão documental, também foram conferidos os scripts, rotas, dados e resultados de testes e build.
+O assistente de IA Codex foi usado como apoio durante a implementação e as revisões deste projeto: análise de componentes, propostas de interface e textos, ajustes de código, testes e documentação.
 
-O README anterior registrava métricas de Lighthouse e uma contagem de testes que não correspondem às verificações executadas nesta revisão. Atualizei esses dados e removi pontuações que não foram revalidadas. Não foram gerados retratos para os perfis: os registros atuais não têm imagens e a interface usa iniciais como alternativa.
+As sugestões foram comparadas com a estrutura e os comportamentos presentes no código. Nesta revisão documental, também foram conferidos os scripts, rotas, dados e resultados de testes e build.
+
+O README anterior registrava métricas de Lighthouse e uma contagem de testes que não correspondem às verificações executadas naquela revisão. Atualizei esses dados e removi pontuações que não foram revalidadas. Não foram gerados retratos para os perfis: os registros atuais não têm imagens e a interface usa iniciais como alternativa.
 
 ## Limitações do escopo demonstrativo
 
-- Os doze profissionais e as informações dos perfis são fictícios e ilustrativos; não indicam credenciamento, disponibilidade ou vínculo real.
+- Os dezoito profissionais e as informações dos perfis são fictícios e ilustrativos; não indicam credenciamento, disponibilidade ou vínculo real.
 - A busca usa JSON local e simula estados assíncronos. Não há backend, banco de dados ou integração com API real.
 - Não é possível agendar consultas, confirmar horários ou contatar profissionais por esta aplicação.
 - Os conteúdos institucionais são conceituais e não representam políticas oficiais da Lacrei Saúde.
 - Os tokens visuais são aproximações próprias do projeto, não tokens oficiais do Marsha Design System.
-- Não há deploy público confirmado neste repositório. As rotas `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` não estão implementadas e retornam 404.
+- As rotas `/compromisso/diversidade`, `/compromisso/acolhimento` e `/compromisso/acessibilidade` não estão implementadas e retornam 404.
 - As capturas em `screenshots/` refletem o estado visual registrado; três capturas institucionais mostram a resposta 404 atual.
 - Não foi realizada nesta revisão uma auditoria WCAG completa, uma medição Lighthouse ou uma validação com leitor de tela.
 
 ## Licença
 
-Este projeto está licenciado sob a licença MIT. Consulte o texto integral em [`LICENSE`](LICENSE). Os direitos autorais são de Thiago Pereira, 2026.
+Este projeto está licenciado sob a licença MIT. Consulte o texto integral em [`LICENSE`](LICENSE).
+
+Os direitos autorais são de Thiago Pereira, 2026.
 
 ## Autoria
 
