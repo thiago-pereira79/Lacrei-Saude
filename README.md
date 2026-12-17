@@ -1,5 +1,5 @@
 
-# Lacrei Saúde — cuidado que acolhe
+# Lacrei Saúde - cuidado que acolhe
 
 **Uma experiência digital que coloca o acolhimento, a diversidade e o acesso ao cuidado em primeiro plano.**
 
