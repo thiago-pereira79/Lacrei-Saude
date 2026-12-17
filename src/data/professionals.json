@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ana-luiza-campos",
+    "name": "Ana Luiza Campos",
+    "pronouns": "ela/dela",
+    "specialty": "Psicologia",
+    "description": "Acompanha pessoas adultas em temas de identidade, relações e saúde emocional, com escuta afirmativa e sem julgamentos.",
+    "modality": "Online e presencial",
+    "location": "São Paulo, SP",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Uso do nome e pronomes"],
+    "approach": "O processo terapêutico parte das experiências e objetivos de cada pessoa. O primeiro encontro é um espaço para conversar sobre expectativas, limites e formas de cuidado."
+  },
+  {
+    "id": "rafael-nunes",
+    "name": "Rafael Nunes",
+    "pronouns": "ele/dele",
+    "specialty": "Nutrição",
+    "description": "Trabalha uma relação mais gentil com a alimentação e planos possíveis para a rotina de cada pessoa.",
+    "modality": "Online",
+    "location": "Recife, PE",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Abordagem sem estigma de peso"],
+    "approach": "O cuidado nutricional considera cultura, orçamento, rotina e preferências. As metas são construídas em conjunto e revistas conforme as necessidades da pessoa."
+  },
+  {
+    "id": "camila-rocha",
+    "name": "Camila Rocha",
+    "pronouns": "ela/dela",
+    "specialty": "Fisioterapia",
+    "description": "Atendimento em movimento, dor e autonomia corporal, com atenção ao conforto e aos limites de cada pessoa.",
+    "modality": "Presencial",
+    "location": "Belo Horizonte, MG",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Ambiente acessível"],
+    "approach": "As sessões são planejadas com consentimento e explicação prévia de cada exercício. O ritmo é combinado e pode ser ajustado a qualquer momento."
+  },
+  {
+    "id": "dani-ferreira",
+    "name": "Dani Ferreira",
+    "pronouns": "elu/delu",
+    "specialty": "Psiquiatria",
+    "description": "Acompanha saúde mental com atenção ao contexto de vida, à autonomia e às decisões compartilhadas.",
+    "modality": "Online e presencial",
+    "location": "São Paulo, SP",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Cuidado afirmativo"],
+    "approach": "A consulta é um espaço para entender necessidades e possibilidades. Decisões sobre tratamento são conversadas com transparência e respeito à autonomia."
+  },
+  {
+    "id": "joana-luz",
+    "name": "Joana Luz",
+    "pronouns": "ela/dela",
+    "specialty": "Clínica geral",
+    "description": "Consulta de rotina e prevenção com espaço para dúvidas, histórico de saúde e conversa sem pressa.",
+    "modality": "Presencial",
+    "location": "Curitiba, PR",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Uso do nome e pronomes"],
+    "approach": "O atendimento começa pela conversa e pelo que é importante para a pessoa naquele momento. Exames e encaminhamentos são explicados antes de qualquer decisão."
+  },
+  {
+    "id": "pedro-matos",
+    "name": "Pedro Matos",
+    "pronouns": "ele/dele",
+    "specialty": "Endocrinologia",
+    "description": "Acompanhamento hormonal e metabólico com comunicação clara e plano de cuidado construído em conjunto.",
+    "modality": "Online",
+    "location": "Salvador, BA",
+    "inclusiveCare": ["Acolhimento LGBTQIAPN+", "Cuidado afirmativo"],
+    "approach": "A consulta é guiada por objetivos definidos pela pessoa. Cada opção é explicada com benefícios, limites e acompanhamento indicado para aquela situação."
+  },
+  {
+    "id": "mariana-alves",
+    "name": "Mariana Alves",
+    "pronouns": "ela/dela",
+    "specialty": "Ginecologia",
+    "description": "Saúde ginecológica e reprodutiva com atendimento inclusivo, respeitando a identidade de gênero e as diferentes configurações corporais.",
+    "modality": "Online e presencial",
+    "location": "São Paulo, SP",
+    "inclusiveCare": [
+      "Atendimento inclusivo para mulheres cis, homens trans e pessoas não binárias que necessitam de cuidado ginecológico",
+      "Respeito à identidade de gênero e às particularidades de cada paciente"
+    ],
+    "approach": "A apresentação demonstrativa destaca cuidado ginecológico e reprodutivo com respeito à identidade de gênero e às particularidades corporais de cada paciente."
+  },
+  {
+    "id": "andre-martins",
+    "name": "André Martins",
+    "pronouns": "ele/dele",
+    "specialty": "Urologia",
+    "description": "Prevenção, saúde urinária e acompanhamento urológico com respeito às particularidades de cada paciente.",
+    "modality": "Online e presencial",
+    "location": "Rio de Janeiro, RJ",
+    "inclusiveCare": [
+      "Cuidado urológico inclusivo",
+      "Comunicação respeitosa e individualizada"
+    ],
+    "approach": "A apresentação demonstrativa contempla prevenção, saúde urinária e acompanhamento urológico com comunicação respeitosa e atenção individualizada."
+  },
+  {
+    "id": "beatriz-moreira",
+    "name": "Beatriz Moreira",
+    "pronouns": "ela/dela",
+    "specialty": "Infectologia",
+    "description": "Orientação, prevenção e acompanhamento de infecções, incluindo saúde sexual, com informação clara e sem estigmas.",
+    "modality": "Online",
+    "location": "Brasília, DF",
+    "inclusiveCare": [
+      "Orientação sobre prevenção combinada, PrEP e PEP, quando aplicáveis",
+      "Acolhimento sem julgamentos e combate ao estigma relacionado às ISTs"
+    ],
+    "approach": "A apresentação demonstrativa reúne orientação e acompanhamento em saúde sexual e prevenção, com linguagem clara e sem estigmas."
+  },
+  {
+    "id": "larissa-mendes",
+    "name": "Larissa Mendes",
+    "pronouns": "ela/dela",
+    "specialty": "Dermatologia",
+    "description": "Cuidados com a pele, prevenção e tratamento de condições dermatológicas, considerando diferentes necessidades individuais.",
+    "modality": "Presencial",
+    "location": "Porto Alegre, RS",
+    "inclusiveCare": [
+      "Atendimento respeitoso a diferentes tipos de pele e necessidades individuais",
+      "Acolhimento e respeito às particularidades corporais"
+    ],
+    "approach": "O perfil demonstra cuidado dermatológico atento a diferentes tipos de pele e às necessidades individuais, com respeito às particularidades corporais."
+  },
+  {
+    "id": "gabriel-costa",
+    "name": "Gabriel Costa",
+    "pronouns": "ele/dele",
+    "specialty": "Fonoaudiologia",
+    "description": "Trabalha comunicação, voz e expressão vocal, considerando os objetivos e o conforto de cada pessoa.",
+    "modality": "Online e presencial",
+    "location": "São Paulo, SP",
+    "inclusiveCare": [
+      "Acompanhamento vocal afirmativo, inclusive para pessoas trans e não binárias",
+      "Respeito à identidade e aos objetivos individuais de comunicação"
+    ],
+    "approach": "O perfil apresenta acompanhamento de comunicação, voz e expressão vocal orientado pelos objetivos e conforto de cada pessoa, incluindo pessoas trans e não binárias."
+  },
+  {
+    "id": "fernanda-oliveira",
+    "name": "Fernanda Oliveira",
+    "pronouns": "ela/dela",
+    "specialty": "Odontologia",
+    "description": "Prevenção e cuidados com a saúde bucal em um ambiente respeitoso, acessível e livre de julgamentos.",
+    "modality": "Presencial",
+    "location": "Curitiba, PR",
+    "inclusiveCare": [
+      "Atendimento inclusivo e respeito ao nome social",
+      "Acolhimento das diferenças e comunicação sem julgamentos"
+    ],
+    "approach": "O perfil demonstra prevenção e cuidado bucal em ambiente inclusivo, com respeito ao nome social e comunicação sem julgamentos."
+  },
+  {
+    "id": "lucas-almeida",
+    "name": "Lucas Almeida",
+    "pronouns": "ele/dele",
+    "specialty": "Obstetrícia",
+    "description": "Acompanhamento gestacional, pré-natal e cuidados durante a gestação, com respeito à identidade de gênero, à autonomia e às particularidades de cada pessoa.",
+    "modality": "Online e presencial",
+    "location": "São Paulo, SP",
+    "inclusiveCare": [
+      "Acompanhamento inclusivo para homens trans, pessoas não binárias e outras pessoas que gestam",
+      "Pré-natal com respeito ao nome, aos pronomes e à identidade de gênero",
+      "Acolhimento sem julgamentos durante a gestação e o parto"
+    ],
+    "approach": "O acompanhamento gestacional deve respeitar a identidade, a autonomia e as necessidades de cada pessoa. O cuidado inclui homens trans, pessoas não binárias e outras pessoas que gestam, com atenção ao conforto, à privacidade e à comunicação respeitosa durante todas as etapas da gestação."
+  },
+  {
+    "id": "marcelo-ribeiro",
+    "name": "Marcelo Ribeiro",
+    "pronouns": "ele/dele",
+    "specialty": "Coloproctologia",
+    "description": "Acompanhamento da saúde intestinal e anorretal, com orientação, prevenção e cuidado individualizado, respeitando as necessidades de cada pessoa.",
+    "modality": "Online e presencial",
+    "location": "Rio de Janeiro, RJ",
+    "inclusiveCare": [
+      "Orientação e acompanhamento da saúde anal e intestinal",
+      "Atendimento respeitoso às diferentes anatomias e necessidades",
+      "Comunicação acolhedora, sem constrangimentos ou julgamentos"
+    ],
+    "approach": "Esta apresentação considera a saúde intestinal e anorretal a partir das necessidades e da história de cada pessoa. As orientações são compartilhadas com clareza, respeitando diferentes anatomias e conduzindo a conversa sem constrangimentos."
+  },
+  {
+    "id": "isabela-martins",
+    "name": "Isabela Martins",
+    "pronouns": "ela/dela",
+    "specialty": "Mastologia",
+    "description": "Prevenção, investigação e acompanhamento da saúde mamária, considerando diferentes corpos, históricos e necessidades individuais.",
+    "modality": "Presencial",
+    "location": "Belo Horizonte, MG",
+    "inclusiveCare": [
+      "Cuidado com a saúde mamária para diferentes corpos e identidades",
+      "Atendimento respeitoso a mulheres cis, homens trans e pessoas não binárias",
+      "Orientação individualizada e comunicação sem julgamentos"
+    ],
+    "approach": "Esta apresentação propõe um espaço respeitoso para conversar sobre prevenção, investigação e acompanhamento da saúde mamária. O cuidado considera corpos, históricos e necessidades individuais, com comunicação clara e sem julgamentos."
+  },
+  {
+    "id": "renata-carvalho",
+    "name": "Renata Carvalho",
+    "pronouns": "ela/dela",
+    "specialty": "Reprodução Humana",
+    "description": "Orientação sobre fertilidade, planejamento reprodutivo e possibilidades de constituição familiar, respeitando diferentes identidades e configurações familiares.",
+    "modality": "Online e presencial",
+    "location": "Curitiba, PR",
+    "inclusiveCare": [
+      "Orientação sobre fertilidade e planejamento reprodutivo",
+      "Informações sobre preservação da fertilidade e possibilidades reprodutivas",
+      "Acolhimento de pessoas LGBTQIAPN+ e diferentes configurações familiares"
+    ],
+    "approach": "O cuidado demonstrativo aborda fertilidade e planejamento reprodutivo de forma individualizada. Possibilidades e informações sobre preservação da fertilidade são conversadas considerando os objetivos e as diferentes configurações familiares de cada pessoa."
+  },
+  {
+    "id": "daniel-costa",
+    "name": "Daniel Costa",
+    "pronouns": "ele/dele",
+    "specialty": "Fisioterapia Pélvica",
+    "description": "Acompanhamento da saúde do assoalho pélvico, considerando conforto, funcionalidade, autonomia corporal e necessidades individuais.",
+    "modality": "Online e presencial",
+    "location": "Porto Alegre, RS",
+    "inclusiveCare": [
+      "Orientação sobre saúde do assoalho pélvico",
+      "Atendimento respeitoso a diferentes anatomias e experiências corporais",
+      "Acompanhamento individualizado em diferentes fases da vida"
+    ],
+    "approach": "O acompanhamento pélvico proposto considera a funcionalidade, o conforto e a autonomia corporal de cada pessoa. A orientação é individualizada e respeita diferentes anatomias e experiências em cada fase da vida."
+  },
+  {
+    "id": "patricia-oliveira",
+    "name": "Patrícia Oliveira",
+    "pronouns": "ela/dela",
+    "specialty": "Medicina de Família e Comunidade",
+    "description": "Acompanhamento integral e continuado da saúde, com foco em prevenção, qualidade de vida e cuidado construído em conjunto com cada pessoa.",
+    "modality": "Online e presencial",
+    "location": "Recife, PE",
+    "inclusiveCare": [
+      "Acompanhamento integral e prevenção em saúde",
+      "Cuidado respeitoso com diferentes identidades e configurações familiares",
+      "Atenção ao contexto de vida, à autonomia e às necessidades individuais"
+    ],
+    "approach": "A proposta de Medicina de Família e Comunidade é acompanhar a saúde ao longo do tempo, com foco em prevenção e qualidade de vida. As decisões são construídas em conjunto, considerando o contexto de vida, a autonomia e as necessidades individuais."
+  }
+]

@@ -1,0 +1,65 @@
+export const theme = {
+  colors: {
+    ink: "#202625",
+    text: "#303A37",
+    muted: "#58635F",
+    green: "#007C61",
+    greenHover: "#006B54",
+    teal: "#00766F",
+    blue: "#075092",
+    mint: "#E7F5F0",
+    mintStrong: "#C4E7DB",
+    cream: "#F4F4F2",
+    surface: "#FFFFFF",
+    border: "#C8D8D3",
+    borderStrong: "#718F85",
+    focus: "#B34E79",
+    error: "#9D2C42",
+    errorBg: "#FFF1F3",
+    successBg: "#EAF6F0",
+  },
+  gradients: {
+    marsha: "linear-gradient(112deg, #00766F 0%, #075092 100%)",
+    soft: "linear-gradient(135deg, #F0F7F4 0%, #F4F4F2 100%)",
+  },
+  fonts: {
+    body: '"Avenir Next", "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    display: '"Avenir Next", "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+  },
+  space: {
+    1: "0.25rem",
+    2: "0.5rem",
+    3: "0.75rem",
+    4: "1rem",
+    5: "1.25rem",
+    6: "1.5rem",
+    8: "2rem",
+    10: "2.5rem",
+    12: "3rem",
+    16: "4rem",
+    20: "5rem",
+    24: "6rem",
+  },
+  radius: {
+    small: "0.375rem",
+    medium: "0.625rem",
+    large: "0.75rem",
+    pill: "999px",
+  },
+  shadow: {
+    card: "0 12px 32px rgba(32, 38, 37, 0.07)",
+    focus: "0 0 0 3px rgba(179, 78, 121, 0.28)",
+  },
+  motion: {
+    fast: "150ms ease",
+    standard: "220ms ease",
+  },
+  breakpoints: {
+    mobile: "36rem",
+    tablet: "48rem",
+    navigation: "72rem",
+    desktop: "68rem",
+  },
+} as const;
+
+export type AppTheme = typeof theme;
